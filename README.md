@@ -10,7 +10,7 @@
 
 ## 🚀 About Me
 - 🎓 Mechatronics Engineer (Class of 2023)  
-- 💻 Specialized in **Front-End (Angular)** with solid knowledge of **MEAN Stack**  
+- 💻 Specialized in **Front-End (Angular)** with solid knowledge of **MEAN Stack @ NTI**  
 - 🛠 Recently Built a full **Inventory & Sales Management System**  
 - 📈 Always looking to collaborate on impactful projects  
 
@@ -61,7 +61,7 @@
 - 🧾 Cart + Orders + Authentication  
 
 <p align="left">
-  <a href="https://github.com/RemoFox/inventory-sales-system" target="_blank">
+  <a href="https://github.com/RemoFox/inventory-system" target="_blank">
     <img src="https://img.shields.io/badge/View_Project-0366d6?style=for-the-badge&logo=github&logoColor=white" title="GitHub Repository"/>
   </a>
    <a href="https://inventory-system-jqys.onrender.com/#/login" target="_blank">
